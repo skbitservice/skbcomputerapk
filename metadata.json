@@ -1,0 +1,6 @@
+{
+  "name": "SKB Computer",
+  "description": "SKB Computer - Products, IT repairs, custom PC builds, and AI-powered help assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
